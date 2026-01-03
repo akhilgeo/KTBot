@@ -1,0 +1,7 @@
+playwright
+python-dotenv
+pyttsx3
+openai
+colorama
+python-pptx
+pypdf
